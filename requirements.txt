@@ -5,3 +5,6 @@ scipy
 flask
 streamlit
 joblib
+matplotlib
+sentence-transformers
+textblob
